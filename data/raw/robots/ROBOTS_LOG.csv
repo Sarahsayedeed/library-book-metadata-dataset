@@ -1,0 +1,7 @@
+host,robots_url,retrieved_at_utc,http_status,sha256
+ocw.mit.edu,https://ocw.mit.edu/robots.txt,2026-11-27T19:42:47.514166+00:00,200,8230d86efa67e974355757980c050b85e584c4d3208381eeffb33f3792dde195
+www.ocw.mit.edu,https://www.ocw.mit.edu/robots.txt,2026-11-27T19:43:12.863443+00:00,200,8230d86efa67e974355757980c050b85e584c4d3208381eeffb33f3792dde195
+live.ocw.mit.edu,https://live.ocw.mit.edu/robots.txt,2026-11-27T19:43:15.974074+00:00,200,8230d86efa67e974355757980c050b85e584c4d3208381eeffb33f3792dde195
+ocw.mit.edu,https://ocw.mit.edu/robots.txt,2026-11-27T20:15:32.030946+00:00,200,8230d86efa67e974355757980c050b85e584c4d3208381eeffb33f3792dde195
+www.ocw.mit.edu,https://www.ocw.mit.edu/robots.txt,2026-11-27T20:15:35.860161+00:00,200,8230d86efa67e974355757980c050b85e584c4d3208381eeffb33f3792dde195
+live.ocw.mit.edu,https://live.ocw.mit.edu/robots.txt,2026-11-27T20:15:38.469644+00:00,200,8230d86efa67e974355757980c050b85e584c4d3208381eeffb33f3792dde195

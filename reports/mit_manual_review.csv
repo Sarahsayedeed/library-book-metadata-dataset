@@ -1,0 +1,8 @@
+course_id,title,missing_fields,source_evidence,review_decision
+6.046j-fall-2005,Cache-Oblivious Algorithms and Data Structures,year,Citation says To appear but provides no publication year.,Keep year empty; retain needs_review.
+6.854j-fall-2008,Lectures on Modern Convex Optimization,year;isbn13,Citation contains a PDF reference but no year or ISBN.,Keep year and ISBN empty; retain needs_review.
+6.100l-fall-2022,"Introduction to Computation and Programming Using Python, Third Edition, with Application to Computational Modeling and Understanding Data",year,Citation provides ISBN 9780262542364 but no publication year.,Keep year empty; retain needs_review.
+6.046j-spring-2012,Combinatorial Optimization: Networks and Matroids,isbn13,Citation provides publisher and year 1976 but no ISBN.,Keep ISBN empty; retain needs_review.
+6.046j-spring-2012,Introduction to the Theory of Computation,isbn13,Citation provides publisher and year 1997 but no ISBN.,Keep ISBN empty; retain needs_review.
+6.046j-spring-2012,Data Structures and Network Algorithms,isbn13,Citation provides publisher and year 1985 but no ISBN.,Keep ISBN empty; retain needs_review.
+6.046j-spring-2012,Elementary Probability Theory with Stochastic Processes,isbn13,Citation provides publisher and year 1974 but no ISBN.,Keep ISBN empty; retain needs_review.
